@@ -64,3 +64,5 @@ Fifty new skills, organised in five themed groups of ten. Built from current tre
 - `/family-budget-meeting-agenda` - Family Budget Meeting Agenda: Builds a calm family budget meeting agenda from topics and figures the user supplies, with time boxes and a decision list at the end.
 - `/subscription-cancellation-script` - Subscription Cancellation Script: Writes a firm and polite cancellation script for a call or chat from service details the user supplies, including a line asking for written confirmation.
 - `/daily-skills-help-5` - Daily Skills Help 5: Lists every command in the 2026-12-14 fifty skill pack grouped by theme, with one line per skill, so the user can find the right skill fast.
+
+A Claude skill by Aryanmouli Cherupalli.
